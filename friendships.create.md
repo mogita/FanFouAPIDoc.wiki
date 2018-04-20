@@ -1,22 +1,22 @@
-#POST /friendships/create
+# POST /friendships/create
 
 添加用户为好友
 
-##路径
+## 路径
 
 	http://api.fanfou.com/friendships/create.[json|xml|rss]
 
-##调用方法
+## 调用方法
 
 	POST
 
-##限制条件
+## 限制条件
 
 	用户登录
 
-##参数:
+## 参数:
 
-###id
+### id
 
 - 作用: 指定需要添加的好友的user_id，或者loginname
 
@@ -24,7 +24,7 @@
 
 - 字段说明: 必选
 
-###mode
+### mode
 
 - 作用: 当`mode=default`(默认)时,返回消息中用户信息包含用户自定义profile.`mode=lite`, profile不会包含在返回信息中
 
@@ -32,9 +32,9 @@
 
 - 字段说明: 可选
 
-##返回结果
+## 返回结果
 
-###成功
+### 成功
 
 - HTTP Status Code
 

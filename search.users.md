@@ -1,18 +1,18 @@
-#GET /search/users
+# GET /search/users
 
 搜索全站用户(只返回其中未被ban掉的用户)
 
-##路径
+## 路径
 
     http://api.fanfou.com/search/users.[json|xml]
 
-##调用方法
+## 调用方法
 
     GET 
 
-##参数：
+## 参数：
 
-###q
+### q
 
 - 作用: 搜索关键词
 
@@ -20,7 +20,7 @@
 
 - 字段说明: 必选
 
-###count
+### count
 
 - 作用: 指定返回用户的数量, 默认为20
 
@@ -28,7 +28,7 @@
 
 - 字段说明: 可选, count 取值范围1至60
 
-###page
+### page
 
 - 作用: page用于指定返回结果的页码
 
@@ -36,7 +36,7 @@
 
 - 字段说明: 可选
 
-###mode
+### mode
 
 - 作用: 当`mode=default`(默认)时,返回消息中用户信息包含用户自定义profile.`mode=lite`, profile不会包含在返回信息中
 
@@ -44,7 +44,7 @@
 
 - 字段说明: 可选
 
-###format
+### format
 
 - 作用: 当`format=html`时,返回消息中@提到的用户,网址等输出html链接
 
@@ -52,7 +52,7 @@
 
 - 字段说明: 可选
 
-###callback
+### callback
 
 - 格式: `callback=javascript`函数名
 
@@ -60,9 +60,9 @@
 
 - 字段说明: 可选
 
-##返回结果
+## 返回结果
 
-###成功
+### 成功
 
 - HTTP Status Code
 
@@ -91,13 +91,13 @@
 
         `xml格式解释请见下方示例`
 
-##示例
+## 示例
 
-###请求URL
+### 请求URL
 
 ``GET http://api.fanfou.com/search/users.xml?q=fanfou&count=1``
 
-###返回结果
+### 返回结果
 
     <?xml version="1.0" encoding="UTF-8"?>
     <users total-number="26">
@@ -130,11 +130,11 @@
 		</user>
 	</users>
 
-###请求URL
+### 请求URL
 
 ``GET http://api.fanfou.com/search/users.json?q=fanfou``
 
-###返回结果
+### 返回结果
     {
         users: [{"id": "test",
                  "name": "测试昵称",
@@ -178,7 +178,7 @@
         total_number: 86
     }
 
-###字段说明
+### 字段说明
 
 <table>
     <tr>

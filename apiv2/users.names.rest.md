@@ -1,16 +1,16 @@
-#GET /users/names/:nickname/
+# GET /users/names/:nickname/
 
 搜索用户
 
-##路径
+## 路径
 
 	http://rest.fanfou.com/users/names/:nickname/
 
-##调用方法
+## 调用方法
 	
 	GET
 
-##参数： 
+## 参数： 
 
         |作用       |格式       |字段说明
 --------|-----------|-----------|------------
@@ -18,7 +18,7 @@
 count|返回结果的条数|count=user_count  |可选
 page|返回结果的页码|page=page_id  |可选
 
-##返回值：
+## 返回值：
 
 返回搜索到的用户
 

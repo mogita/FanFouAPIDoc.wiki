@@ -1,16 +1,16 @@
-#GET /statuses/mentions/
+# GET /statuses/mentions/
 
 显示提到当前用户的消息
 
-##路径
+## 路径
 
 	http://rest.fanfou.com/statuses/mentions/
 
-##调用方法
+## 调用方法
 	
 	GET
 
-##参数： 
+## 参数： 
 
         |作用       |格式       |字段说明
 --------|-----------|-----------|------------
@@ -19,7 +19,7 @@ page|返回结果的页码|page=page_id  |可选
 since_id|只返消息id大于此id的消息|since_id=msgid  |可选
 max_id|只返消息id小于等于此id的消息|max_id=msgid  |可选
 
-##返回值：
+## 返回值：
 
 显示回复当前用户的消息
 

@@ -1,20 +1,20 @@
-#GET /favourites/user_timeline/:userid/
+# GET /favourites/user_timeline/:userid/
 
 浏览指定用户收藏消息
 
-##路径
+## 路径
 
 	http://rest.fanfou.com/favourites/user_timeline/:userid/
 
-##调用方法
+## 调用方法
 	
 	GET
 
-##条件限制
+## 条件限制
 
     用户未设置隐私或用户为登录用户好友
 
-##参数： 
+## 参数： 
 
         |作用       |格式       |字段说明
 --------|-----------|-----------|------------
@@ -22,7 +22,7 @@
 count|返回消息的条数|count=msg_count  |可选, 取值范围1至60
 page|返回结果的页码|page=page_id  |可选
 
-##返回值：
+## 返回值：
 
 返回收藏消息
 

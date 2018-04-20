@@ -1,22 +1,22 @@
-#GET /account/rate_limit_status
+# GET /account/rate_limit_status
 
 获取 API 限制
 
-##路径
+## 路径
 
     http://api.fanfou.com/account/rate_limit_status.[json|xml]
 
-##调用方法
+## 调用方法
 
     GET
 
-##条件限制
+## 条件限制
 
     需要登陆
 
-##参数
+## 参数
 
-###callback
+### callback
 
 - 作用: 当使用json格式时,生成的json对象将作为参数传给指定的javascript函数
 
@@ -24,7 +24,7 @@
 
 - 字段说明: 可选
 
-##返回值
+## 返回值
 
 成功
 

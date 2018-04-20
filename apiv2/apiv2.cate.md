@@ -1,9 +1,9 @@
 
-#API Resources
+# API Resources
 
 
 
-##favorites
+## favorites
 
 favorites 相关API
 
@@ -37,7 +37,7 @@ favorites 相关API
 </table>
 
 
-##friendships
+## friendships
 
 friendships 相关API
 
@@ -64,7 +64,7 @@ friendships 相关API
 </table>
 
 
-##account
+## account
 
 account 相关API
 
@@ -84,7 +84,7 @@ account 相关API
 </table>
 
 
-##users
+## users
 
 users 相关API
 
@@ -125,7 +125,7 @@ users 相关API
 </table>
 
 
-##statuses
+## statuses
 
 statuses 相关API
 
@@ -194,6 +194,6 @@ statuses 相关API
 </table>
 
 
-## 错误代码和返回值
+##  错误代码和返回值
 
 [[ErrorCodes_Responses]]

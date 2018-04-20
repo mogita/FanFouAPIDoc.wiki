@@ -1,16 +1,16 @@
-#GET /users/:userid/followers/
+# GET /users/:userid/followers/
 
 返回用户的关注者
 
-##路径
+## 路径
 
 	http://rest.fanfou.com/users/:userid/followers/
 
-##调用方法
+## 调用方法
 	
 	GET
 
-##参数： 
+## 参数： 
 
         |作用       |格式       |字段说明
 --------|-----------|-----------|------------
@@ -18,7 +18,7 @@
 count|返回结果的数量|count=msg_count  |可选, 取值范围1至60
 page|返回结果的页码|page=page_id  |可选
 
-##返回值：
+## 返回值：
 
 返回用户的关注者
 

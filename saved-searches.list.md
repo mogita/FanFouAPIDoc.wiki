@@ -1,18 +1,18 @@
-#GET /saved_searches/list
+# GET /saved_searches/list
 
 列出登录用户保存的搜索关键字
 
-##路径
+## 路径
 
     http://api.fanfou.com/saved_searches/list.[json|xml|rss]
 
-##调用方法
+## 调用方法
 
     GET 
 
-##参数：
+## 参数：
 
-###callback
+### callback
 
 - 作用: 当使用json格式时,生成的json对象将作为参数传给指定的javascript函数
 
@@ -20,9 +20,9 @@
 
 - 字段说明: 可选
 
-##返回结果
+## 返回结果
 
-###成功
+### 成功
 
 - HTTP Status Code
 

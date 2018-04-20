@@ -1,22 +1,22 @@
-#DELETE /statuses/:statusid
+# DELETE /statuses/:statusid
 
 删除指定的消息
 
-##路径
+## 路径
 
 	http://rest.fanfou.com/statuses/:statusid
 
-##调用方法
+## 调用方法
 	
 	DELETE
 
-##参数： 
+## 参数： 
 
         |作用       |格式       |字段说明
 --------|-----------|-----------|------------
 :statusid     |指定消息id| |必选
 
-##返回值：
+## 返回值：
 
 返回消息内容
 

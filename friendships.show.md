@@ -1,22 +1,22 @@
-#GET /friendships/show
+# GET /friendships/show
 
 返回两个用户之间follow关系的详细信息
 
-##路径
+## 路径
 
 	http://api.fanfou.com/friendships/show.[json|xml|rss]
 
-##调用方法
+## 调用方法
 
 	GET
 
-##限制条件
+## 限制条件
 
 	用户登录
 
-##参数:
+## 参数:
 
-###source_login_name
+### source_login_name
 
 - 作用: 指定第一个用户的login_name
 
@@ -24,7 +24,7 @@
 
 - 字段说明: source_login_name/source_id必选其一
 
-###target_login_name
+### target_login_name
 
 - 作用: 指定第二个用户的login_name
 
@@ -32,7 +32,7 @@
 
 - 字段说明: target_login_name/target_id必选其一
 
-###source_id
+### source_id
 
 - 作用: 指定第一个用户的id
 
@@ -40,7 +40,7 @@
 
 - 字段说明: source_login_name/source_id必选其一
 
-###target_id
+### target_id
 
 - 作用: 指定第二个用户的id
 
@@ -48,9 +48,9 @@
 
 - 字段说明: target_login_name/target_id必选其一
 
-##返回结果
+## 返回结果
 
-###成功
+### 成功
 
 - HTTP Status Code
 
@@ -62,7 +62,7 @@
  
 		`json格式解释请见下方示例`
 
-##示例
+## 示例
 
 ``GET http://api.fanfou.com/friendships/show.json?source_login_name=test&target_login_name=debug``
 

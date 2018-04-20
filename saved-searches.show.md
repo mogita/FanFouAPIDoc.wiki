@@ -1,22 +1,22 @@
-#GET /saved_searches/show
+# GET /saved_searches/show
 
 返回搜索关键字的详细信息
 
-##路径
+## 路径
 
     http://api.fanfou.com/saved_searches/show.[json|xml|rss]
 
-##调用方法
+## 调用方法
 
     GET
 
-##限制条件
+## 限制条件
 
     用户登录
 
-##参数:
+## 参数:
 
-###id
+### id
 
 - 作用: 指定需要浏览的关键字id
 
@@ -24,7 +24,7 @@
 
 - 字段说明: 必选
 
-###callback
+### callback
 
 - 作用: 当使用json格式时,生成的json对象将作为参数传给指定的javascript函数
 
@@ -32,9 +32,9 @@
 
 - 字段说明: 可选
 
-##返回结果
+## 返回结果
 
-###成功
+### 成功
 
 - HTTP Status Code
 
@@ -46,13 +46,13 @@
 
         返回一个`saved search object`，`saved search object`的格式参见示例
 
-##示例
+## 示例
 
-###请求URL
+### 请求URL
 
 ``curl -u u:pwd http://api.fanfou.com/saved_searches/show.json?id=21071``
 
-###返回结果
+### 返回结果
 
     {
         "id": 21071,
@@ -61,7 +61,7 @@
         "created_at": "Thu Nov 10 09:05:03 +0000 2011"
     }
 
-###字段说明
+### 字段说明
 
 <table>
     <tr>

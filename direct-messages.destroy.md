@@ -1,22 +1,22 @@
-#POST /direct_messages/destroy
+# POST /direct_messages/destroy
 
 删除某条私信
 
-##路径
+## 路径
 
     http://api.fanfou.com/direct_messages/destroy.[json|xml|rss]
 
-##调用方法
+## 调用方法
 
     POST
 
-##限制条件
+## 限制条件
 
     用户登录, 只能删除自己发出或收到的私信, API需要有读用户私信的权限
 
-##参数:
+## 参数:
 
-###id
+### id
 
 - 作用: 指定需要删除的私信id
 
@@ -24,7 +24,7 @@
 
 - 字段说明: 必选
 
-###callback
+### callback
 
 - 作用: 当使用json格式时,生成的json对象将作为参数传给指定的javascript函数
 
@@ -32,9 +32,9 @@
 
 - 字段说明: 可选
 
-##返回结果
+## 返回结果
 
-###成功
+### 成功
 
 返回被删除私信的详细内容
 

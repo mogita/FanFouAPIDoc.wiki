@@ -1,4 +1,4 @@
-#GET /statuses/friends_timeline
+# GET /statuses/friends_timeline
 
 显示指定用户好友的20条消息(未设置隐私用户和登录用户好友的消息)
 

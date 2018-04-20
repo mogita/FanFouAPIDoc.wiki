@@ -1,18 +1,18 @@
-#GET /favorites
+# GET /favorites
 
 浏览指定用户收藏消息(未设置隐私用户或登录用户好友)
 
-##路径
+## 路径
 
     http://api.fanfou.com/favorites/id.[json|xml|rss]
 
-##调用方法
+## 调用方法
 
     GET 
 
-##参数：
+## 参数：
 
-###id
+### id
 
 - 作用: 目标用户的id
 
@@ -20,7 +20,7 @@
 
 - 字段说明: 可选
 
-###count
+### count
 
 - 作用: 指定指定返回消息的条数
 
@@ -28,7 +28,7 @@
 
 - 字段说明: 可选, count 取值范围1至60
 
-###page
+### page
 
 - 作用: 指定返回结果的页码
 
@@ -36,7 +36,7 @@
 
 - 字段说明: 可选
 
-###mode
+### mode
 
 - 作用: 当`mode=default`(默认)时,返回消息中用户信息包含用户自定义profile.`mode=lite`, profile不会包含在返回信息中
 
@@ -44,7 +44,7 @@
 
 - 字段说明: 可选
 
-###format
+### format
 
 - 作用: 当`format=html`时,返回消息中@提到的用户,网址等输出html链接
 
@@ -52,7 +52,7 @@
 
 - 字段说明: 可选
 
-###callback
+### callback
 
 - 作用: 当使用json格式时,生成的json对象将作为参数传给指定的javascript函数
 
@@ -60,9 +60,9 @@
 
 - 字段说明: 可选
 
-##返回结果
+## 返回结果
 
-###成功
+### 成功
 
 - HTTP Status Code
 

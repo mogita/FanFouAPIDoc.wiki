@@ -1,22 +1,22 @@
-#GET /statuses/show
+# GET /statuses/show
 
 返回好友或未设置隐私用户的某条消息
 
-##路径
+## 路径
 
     http://api.fanfou.com/statuses/show.[json|xml|rss]
 
-##调用方法
+## 调用方法
 
     GET
 
-##限制条件
+## 限制条件
 
     用户登录
 
-##参数:
+## 参数:
 
-###id
+### id
 
 - 作用: 指定需要浏览的消息id
 
@@ -24,7 +24,7 @@
 
 - 字段说明: 必选
 
-###mode
+### mode
 
 - 作用: 当`mode=default`(默认)时,返回消息中用户信息包含用户自定义profile.`mode=lite`, profile不会包含在返回信息中
 
@@ -32,7 +32,7 @@
 
 - 字段说明: 可选
 
-###format
+### format
 
 - 作用: 当format=html时,返回消息中@提到的用户,网址等输出html链接
 
@@ -40,7 +40,7 @@
 
 - 字段说明: 可选
 
-###callback
+### callback
 
 - 作用: 当使用json格式时,生成的json对象将作为参数传给指定的javascript函数
 
@@ -48,9 +48,9 @@
 
 - 字段说明: 可选
 
-##返回结果
+## 返回结果
 
-###成功
+### 成功
 
 - HTTP Status Code
 
@@ -62,9 +62,9 @@
 
         `json格式解释请见下方示例`
 
-###失败
+### 失败
 
-####试图访问隐私用户的消息
+#### 试图访问隐私用户的消息
 - HTTP Status Code
     `403 Forbidden HTTP/1.1`
 
@@ -85,7 +85,7 @@
             <error>你没有通过这个用户的验证</error>
             </hash>
 
-####id所指定的消息不存在
+#### id所指定的消息不存在
 - HTTP Status Code
 
     `404 Not Found HTTP/1.1`
@@ -107,13 +107,13 @@
             <error>没有这条消息</error>
             </hash>
 
-##示例
+## 示例
 
-###请求URL
+### 请求URL
 
 ``GET http://api.fanfou.com/statuses/show.json?id=UcIlC04F2pQ``
 
-###返回结果
+### 返回结果
 
     {
         "created_at": "Wed Nov 09 07:15:21 +0000 2011",
@@ -163,7 +163,7 @@
                  }
     }
 
-###字段说明
+### 字段说明
 
 <table>
     <tr>

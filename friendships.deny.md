@@ -1,22 +1,22 @@
-#POST /friendships/deny
+# POST /friendships/deny
 
 拒绝好友请求
 
-##路径
+## 路径
 
 	http://api.fanfou.com/friendships/deny.[json|xml]
 
-##调用方法
+## 调用方法
 
 	POST
 
-##限制条件
+## 限制条件
 
 	用户登录
 
-##参数:
+## 参数:
 
-###id
+### id
 
 - 作用: 指定需要拒绝的好友的user_id，或者loginname
 
@@ -24,7 +24,7 @@
 
 - 字段说明: 必选
 
-###mode
+### mode
 
 - 作用: 当`mode=default`(默认)时,返回消息中用户信息包含用户自定义profile.`mode=lite`, profile不会包含在返回信息中
 
@@ -32,7 +32,7 @@
 
 - 字段说明: 可选
 
-###format
+### format
 
 - 作用: 当format=html时,返回消息中@提到的用户,网址等输出html链接
 
@@ -40,7 +40,7 @@
 
 - 字段说明: 可选
 
-###callback
+### callback
 
 - 作用: 当使用json格式时,生成的json对象将作为参数传给指定的javascript函数
 
@@ -48,9 +48,9 @@
 
 - 字段说明: 可选
 
-##返回结果
+## 返回结果
 
-###成功
+### 成功
 
 - HTTP Status Code
 
@@ -62,7 +62,7 @@
 
         好友的详细信息，格式参见[[users.show]]
 
-###失败
+### 失败
 
 - HTTP Status Code
 

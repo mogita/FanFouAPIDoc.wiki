@@ -1,18 +1,18 @@
-#GET /trends/list
+# GET /trends/list
 
 列出饭否热门话题
 
-##路径
+## 路径
 
     http://api.fanfou.com/trends/list.[json|xml|rss]
 
-##调用方法
+## 调用方法
 
     GET 
 
-##参数：
+## 参数：
 
-###callback
+### callback
 
 - 作用: 当使用json格式时,生成的json对象将作为参数传给指定的javascript函数
 
@@ -20,9 +20,9 @@
 
 - 字段说明: 可选
 
-##返回结果
+## 返回结果
 
-###成功
+### 成功
 
 - HTTP Status Code
 
@@ -34,13 +34,13 @@
 
         返回的格式参见示例
 
-##示例
+## 示例
 
-###请求URL
+### 请求URL
 
 ``curl -u u:pwd http://api.fanfou.com/trends/list.json``
 
-###返回结果
+### 返回结果
 
     {"as_of":"Thu Nov 10 09:57:23 +0000 2011",
      "trends":[{"name":"萤火一号",
@@ -69,7 +69,7 @@
             ]
     }
 
-###字段说明
+### 字段说明
 
 <table>
     <tr>

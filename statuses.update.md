@@ -1,22 +1,22 @@
-#POST /statuses/update
+# POST /statuses/update
 
 发送消息
 
-##路径
+## 路径
 
     http://api.fanfou.com/statuses/update.[json|xml|rss]
 
-##调用方法
+## 调用方法
 
     POST 
 
-##限制条件
+## 限制条件
 
     用户登录, 发送消息频率限制
 
-##参数：
+## 参数：
 
-###status
+### status
 
 - 作用: 消息内容
 
@@ -24,7 +24,7 @@
 
 - 字段说明: 必选，长度不大于140
 
-###in\_reply\_to\_status\_id
+### in\_reply\_to\_status\_id
 
 - 作用: 回复的消息id
 
@@ -32,7 +32,7 @@
 
 - 字段说明: 可选
 
-###in\_reply\_to\_user\_id
+### in\_reply\_to\_user\_id
 
 - 作用: 回复的用户id
 
@@ -40,7 +40,7 @@
 
 - 字段说明: 可选
 
-###repost\_status\_id
+### repost\_status\_id
 
 - 作用: 转发的消息id
 
@@ -48,7 +48,7 @@
 
 - 字段说明: 可选
 
-###source
+### source
 
 - 作用: 消息来源
 
@@ -56,7 +56,7 @@
 
 - 字段说明: 可选, source应为英文字符串
 
-###mode
+### mode
 
 - 作用: 当`mode=default`(默认)时,返回消息中用户信息包含用户自定义profile.`mode=lite`, profile不会包含在返回信息中
 
@@ -64,7 +64,7 @@
 
 - 字段说明: 可选
 
-###format
+### format
 
 - 作用: 当format=html时,返回消息中@提到的用户,网址等输出html链接
 
@@ -72,7 +72,7 @@
 
 - 字段说明: 可选
 
-###location
+### location
 
 - 作用: 发布消息的地点
 
@@ -80,7 +80,7 @@
 
 - 字段说明: 可选, 最多30个字符, 使用'地点名称' 或 '一个半角逗号分隔的经纬度坐标'。如：`北京市海淀区` 或者 `39.9594049,116.298419`
 
-###callback
+### callback
 
 - 作用: 当使用json格式时,生成的json对象将作为参数传给指定的javascript函数
 
@@ -88,9 +88,9 @@
 
 - 字段说明: 可选
 
-##返回结果
+## 返回结果
 
-###成功
+### 成功
 
 - HTTP Status Code
 
@@ -102,7 +102,7 @@
 
         返回发送完成的消息，详细格式参见[[statuses.show]]
 
-###失败
+### 失败
 
 - HTTP Status Code
 

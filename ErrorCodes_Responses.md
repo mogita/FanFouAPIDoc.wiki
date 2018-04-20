@@ -1,6 +1,6 @@
-#错误代码和返回值
+# 错误代码和返回值
 
-## HTTP Status Codes
+##  HTTP Status Codes
 
 饭否API会根据不同的请求返回对应的[HTTP Status Codes]('http://en.wikipedia.org/wiki/List_of_HTTP_status_codes'). 各种返回值如下：
 
@@ -11,7 +11,7 @@
 * **403 Forbidden**： 用户无访问权限，例如访问了设置隐私的用户、消息等
 * **404 Not Found**： 请求的资源已经不存在，例如访问了不存在的用户、消息等
 
-## 返回错误信息示例
+##  返回错误信息示例
 
 * json
 

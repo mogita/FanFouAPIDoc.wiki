@@ -1,8 +1,8 @@
-#API Resources
+# API Resources
 
 
 
-##search
+## search
 
 search 相关API
 
@@ -36,7 +36,7 @@ search 相关API
 </table>
 
 
-##blocks
+## blocks
 
 blocks 相关API
 
@@ -84,7 +84,7 @@ blocks 相关API
 </table>
 
 
-##users
+## users
 
 users 相关API
 
@@ -146,7 +146,7 @@ users 相关API
 </table>
 
 
-##account
+## account
 
 account 相关API
 
@@ -208,7 +208,7 @@ account 相关API
 </table>
 
 
-##saved-searches
+## saved-searches
 
 saved-searches 相关API
 
@@ -249,7 +249,7 @@ saved-searches 相关API
 </table>
 
 
-##photos
+## photos
 
 photos 相关API
 
@@ -276,7 +276,7 @@ photos 相关API
 </table>
 
 
-##trends
+## trends
 
 trends 相关API
 
@@ -296,7 +296,7 @@ trends 相关API
 </table>
 
 
-##followers
+## followers
 
 followers 相关API
 
@@ -316,7 +316,7 @@ followers 相关API
 </table>
 
 
-##favorites
+## favorites
 
 favorites 相关API
 
@@ -350,7 +350,7 @@ favorites 相关API
 </table>
 
 
-##friendships
+## friendships
 
 friendships 相关API
 
@@ -412,7 +412,7 @@ friendships 相关API
 </table>
 
 
-##friends
+## friends
 
 friends 相关API
 
@@ -432,7 +432,7 @@ friends 相关API
 </table>
 
 
-##statuses
+## statuses
 
 statuses 相关API
 
@@ -529,7 +529,7 @@ statuses 相关API
 </table>
 
 
-##direct-messages
+## direct-messages
 
 direct-messages 相关API
 
@@ -584,6 +584,6 @@ direct-messages 相关API
 </table>
 
 
-## 错误代码和返回值
+##  错误代码和返回值
 
 [[ErrorCodes_Responses]]

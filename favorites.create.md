@@ -1,20 +1,20 @@
-#POST /favorites/create
+# POST /favorites/create
 
 收藏消息(当前用户关注者和未设置隐私用户发出的消息)
 
-##路径
+## 路径
 
     http://api.fanfou.com/favorites/create/:id.[json|xml|rss]
 
-##调用方法
+## 调用方法
 
     POST 
 
-##参数：
+## 参数：
 
-### URL中的参数
+###  URL中的参数
 
-###id
+### id
 
 - 作用: 目标消息的id
 
@@ -22,7 +22,7 @@
 
 - 字段说明: 必选
 
-###mode
+### mode
 
 - 作用: 当`mode=default`(默认)时,返回消息中用户信息包含用户自定义profile.`mode=lite`, profile不会包含在返回信息中
 
@@ -30,7 +30,7 @@
 
 - 字段说明: 可选
 
-###format
+### format
 
 - 作用: 当`format=html`时,返回消息中@提到的用户,网址等输出html链接
 
@@ -38,7 +38,7 @@
 
 - 字段说明: 可选
 
-###callback
+### callback
 
 - 作用: 当使用json格式时,生成的json对象将作为参数传给指定的javascript函数
 
@@ -46,9 +46,9 @@
 
 - 字段说明: 可选
 
-##返回结果
+## 返回结果
 
-###成功
+### 成功
 
 返回被收藏消息的详细内容
 

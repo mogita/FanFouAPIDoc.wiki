@@ -36,7 +36,7 @@ def request_to_header(request, realm=''):
                 auth_header += ', %s="%s"' % (k, oauth.escape(str(v)))
     return {'Authorization': auth_header}
 
-# get username and password from command line 
+#  get username and password from command line 
 username = sys.argv[1]
 passwd = sys.argv[2]
 

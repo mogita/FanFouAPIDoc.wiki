@@ -1,22 +1,22 @@
-#GET /privete_messages/conversation_list
+# GET /privete_messages/conversation_list
 
 以对话的形式返回当前用户的私信列表
 
-##路径
+## 路径
 
     http://api.fanfou.com/direct_messages/conversation_list.[json|xml]
 
-##调用方法
+## 调用方法
 
     GET 
 
-##限制条件
+## 限制条件
 
     用户登录, API需要有读用户私信的权限
 
-##参数：
+## 参数：
 
-###count
+### count
 
 - 作用: 指定返回用户的数量, 默认为20
 
@@ -24,7 +24,7 @@
 
 - 字段说明: 可选, count 取值范围1至60
 
-###page
+### page
 
 - 作用: page用于指定返回结果的页码
 
@@ -32,7 +32,7 @@
 
 - 字段说明: 可选
 
-###mode
+### mode
 
 - 作用: 当`mode=default`(默认)时,返回消息中用户信息包含用户自定义profile.`mode=lite`, profile不会包含在返回信息中
 
@@ -40,7 +40,7 @@
 
 - 字段说明: 可选
 
-###callback
+### callback
 
 - 格式: `callback=javascript`函数名
 
@@ -48,9 +48,9 @@
 
 - 字段说明: 可选
 
-##返回结果
+## 返回结果
 
-###成功
+### 成功
 
 - HTTP Status Code
 
@@ -62,13 +62,13 @@
 
         `json格式解释请见下方示例`
 
-##示例
+## 示例
 
-###请求URL
+### 请求URL
 
 ``GET http://api.lcff.com/direct_messages/conversation_list.json?mode=lite&count=1``
 
-###返回结果
+### 返回结果
     [
         {dm: {id: "-SVsfHE_1RU",
               text: "asdf",
@@ -124,7 +124,7 @@
         }
     ]
 
-###字段说明
+### 字段说明
 
 <table>
     <tr>

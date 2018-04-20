@@ -1,22 +1,22 @@
-#POST /direct_messages/new
+# POST /direct_messages/new
 
 发送私信
 
-##路径
+## 路径
 
     http://api.fanfou.com/direct_messages/new.[json|xml|rss]
 
-##调用方法
+## 调用方法
 
     POST 
 
-##限制条件
+## 限制条件
 
     用户登录, 发送私信频率限制, API需要有发送私信的权限
 
-##参数：
+## 参数：
 
-###user
+### user
 
 - 作用: 发送私信目的用户
 
@@ -24,7 +24,7 @@
 
 - 字段说明: 必选
 
-###text
+### text
 
 - 作用: 私信内容
 
@@ -32,7 +32,7 @@
 
 - 字段说明: 必选, 长度小于140
 
-###in\_reply\_to\_id
+### in\_reply\_to\_id
 
 - 作用: 回复的私信id
 
@@ -40,7 +40,7 @@
 
 - 字段说明: 可选
 
-###mode
+### mode
 
 - 作用: 当`mode=default`(默认)时,返回消息中用户信息包含用户自定义profile.`mode=lite`, profile不会包含在返回信息中
 
@@ -48,7 +48,7 @@
 
 - 字段说明: 可选
 
-###callback
+### callback
 
 - 作用: 当使用json格式时,生成的json对象将作为参数传给指定的javascript函数
 
@@ -56,9 +56,9 @@
 
 - 字段说明: 可选
 
-##返回结果
+## 返回结果
 
-###成功
+### 成功
 
 - HTTP Status Code
 
@@ -70,11 +70,11 @@
 
         已发送私信的详细内容，私信格式参见示例
 
-##示例
+## 示例
 
 ``curl -u "test:pwd" -d "user=lisztli&text=test_direct_message" "api.fanfou.com/direct_messages/new.json"``
 
-###返回结果
+### 返回结果
     {
         "id": "wgFPBXHGdwQ",
         "text": "test_direct_message",
@@ -197,7 +197,7 @@
          }
     }
 
-###字段说明
+### 字段说明
 
 <table>
     <tr>

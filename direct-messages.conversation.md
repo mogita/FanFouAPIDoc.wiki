@@ -1,22 +1,22 @@
-#GET /direct_messages/conversation
+# GET /direct_messages/conversation
 
 以对话的形式返回当前用户与某用户的私信
 
-##路径
+## 路径
 
     http://api.fanfou.com/direct_messages/conversation.[json|xml]
 
-##调用方法
+## 调用方法
 
     GET 
 
-##限制条件
+## 限制条件
 
     用户登录, API需要有读用户私信的权限
 
-##参数：
+## 参数：
 
-###id
+### id
 
 - 作用: 指定私信对话的用户
 
@@ -24,7 +24,7 @@
 
 - 字段说明: 必选
 
-###count
+### count
 
 - 作用: 指定返回用户的数量, 默认为20
 
@@ -32,7 +32,7 @@
 
 - 字段说明: 可选, count 取值范围1至60
 
-###page
+### page
 
 - 作用: 指定返回结果的页码
 
@@ -40,7 +40,7 @@
 
 - 字段说明: 可选
 
-###max_id
+### max_id
 
 - 作用: 只返回id小于等于`max_id`的私信
 
@@ -48,7 +48,7 @@
 
 - 字段说明: 可选
 
-###since_id
+### since_id
 
 - 作用: 只返回id大于`since_id`的私信
 
@@ -56,7 +56,7 @@
 
 - 字段说明: 可选
 
-###mode
+### mode
 
 - 作用: 当`mode=default`(默认)时,返回消息中用户信息包含用户自定义profile.`mode=lite`, profile不会包含在返回信息中
 
@@ -64,7 +64,7 @@
 
 - 字段说明: 可选
 
-###callback
+### callback
 
 - 格式: `callback=javascript`函数名
 
@@ -72,9 +72,9 @@
 
 - 字段说明: 可选
 
-##返回结果
+## 返回结果
 
-###成功
+### 成功
 
 - HTTP Status Code
 

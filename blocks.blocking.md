@@ -1,22 +1,22 @@
-#GET /blocks/blocking
+# GET /blocks/blocking
 
 获取黑名单上用户资料
 
-##路径
+## 路径
 
 	http://api.fanfou.com/blocks/blocking.[json|xml|rss]
 
-##调用方法
+## 调用方法
 
 	GET
 
-##限制条件
+## 限制条件
 
 	用户登录
 
-##参数:
+## 参数:
 
-###mode
+### mode
 
 - 作用: 当`mode=default`(默认)时,返回消息中用户信息包含用户自定义profile.`mode=lite`, profile不会包含在返回信息中
 
@@ -24,7 +24,7 @@
 
 - 字段说明: 可选
 
-###page
+### page
 
 - 作用: 用以返回指定页号的结果
 
@@ -32,7 +32,7 @@
 
 - 字段说明: 可选
 
-##count
+## count
 
 - 作用: 用以指定每页返回结果的数量
 
@@ -40,9 +40,9 @@
 
 - 字段说明: 可选（默认值为20）
 
-##返回结果
+## 返回结果
 
-###成功
+### 成功
 
 - HTTP Status Code
 
