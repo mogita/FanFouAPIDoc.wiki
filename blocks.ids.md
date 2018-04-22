@@ -32,8 +32,8 @@
 
 ``GET http://api.fanfou.com/blocks/ids.json``
 
-	{
-		"loginname1",
-		"loginname2",
-		...
-	}
+[
+  "user_id1",
+  "user_id2",
+  ...
+]
